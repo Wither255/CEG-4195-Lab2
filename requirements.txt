@@ -1,0 +1,8 @@
+flask
+python-dotenv
+torch
+torchvision
+numpy
+pillow
+pytest
+scikit-learn
